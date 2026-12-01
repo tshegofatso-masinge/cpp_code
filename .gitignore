@@ -1,0 +1,25 @@
+# Compiled output
+*.o
+*.out
+*.exe
+*.gch
+
+# Executables with no extension (like 'main', 'program')
+main
+program
+
+# Build directories
+build/
+bin/
+cmake-build-*/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
